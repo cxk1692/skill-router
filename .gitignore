@@ -1,0 +1,16 @@
+# Node
+node_modules/
+dist/
+*.log
+.env
+.env.*
+
+# Local vaults created by this tool
+.vault*/
+skill-router-vault/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

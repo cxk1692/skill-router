@@ -1,0 +1,55 @@
+{
+  "name": "skill-router-mcp",
+  "version": "0.2.0",
+  "description": "Local skill vault and bilingual intent router for AI coding agents. Moves idle SKILL.md folders out of the host auto-scan path and injects only the skill a prompt needs.",
+  "type": "module",
+  "bin": {
+    "skill-router": "./dist/src/index.js"
+  },
+  "main": "./dist/src/index.js",
+  "files": [
+    "dist/src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/src/index.js",
+    "test": "node --test dist/test/*.test.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "agent-skills",
+    "skill-router",
+    "claude-code",
+    "antigravity",
+    "cursor",
+    "codex",
+    "token-saving",
+    "progressive-disclosure",
+    "bm25",
+    "bilingual"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cxk1692/skill-router.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cxk1692/skill-router/issues"
+  },
+  "homepage": "https://github.com/cxk1692/skill-router#readme",
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "typescript": "^5.8.2"
+  }
+}
