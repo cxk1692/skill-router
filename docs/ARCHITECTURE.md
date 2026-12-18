@@ -81,7 +81,7 @@ flowchart TD
 
 ---
 
-## 4. 目录结构 (`I:\projects\skill-router`)
+## 4. 目录结构
 
 ```text
 skill-router/

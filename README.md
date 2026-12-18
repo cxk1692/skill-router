@@ -1,10 +1,16 @@
 # ⚡ Skill Router
 
-> A local skill vault and bilingual intent router for AI coding agents.
-> Moves idle `SKILL.md` folders out of the host's auto-scan path, then injects
-> only the one skill a prompt actually needs.
+[![CI](https://github.com/cxk1692/skill-router/actions/workflows/ci.yml/badge.svg)](https://github.com/cxk1692/skill-router/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-**MIT licensed. Local-only. No API key required. Zero telemetry egress.**
+> A local skill vault and bilingual intent router for AI coding agents and any MCP-compatible host.
+> Moves idle `SKILL.md` folders out of the host's auto-scan path, then injects
+> only the one skill a prompt actually needs — ranked by a bilingual (English + 中文) BM25 index, entirely on your machine.
+
+- **Universal MCP / Agent Skill protocol** — works with Claude Code, Cursor, Codex, Antigravity and any MCP client; a zero-token `UserPromptSubmit` hook is included for Claude Code.
+- **Bilingual BM25 routing** — English skill descriptions still match colloquial Chinese prompts; median routing latency is under 1 ms on 109 skills.
+- **Local-only, zero telemetry egress** — no API key required; optional OpenAI-compatible LLM rerank only fires when you opt in.
+- **MIT licensed**, TypeScript, Node ≥ 18.18, zero runtime dependencies beyond the MCP SDK and zod.
 
 ---
 
