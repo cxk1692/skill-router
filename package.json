@@ -15,7 +15,7 @@
   "scripts": {
     "build": "tsc",
     "start": "node dist/src/index.js",
-    "test": "node --test dist/test"
+    "test": "node --test dist/test/router.test.js"
   },
   "keywords": [
     "mcp",
